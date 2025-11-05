@@ -1,0 +1,122 @@
+
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Кума Лиса — горещ шоколад & мастика</title>
+<meta name="description" content="Истинската рецепта на коктейл „Кума Лиса“ — горещ шоколад и мастика. Историята на Оги Мастиката и носталгична ретро лисица." />
+<style>
+  :root{--bg:#09311f;--panel:#0f3b28;--accent:#d9cfae;--muted:#bfc9b7;--card:#103a2a}
+  *{box-sizing:border-box}
+  body{margin:0; font-family: "Segoe UI", Roboto, Arial, sans-serif; background:linear-gradient(180deg,#06261a,#08321f); color:var(--accent); -webkit-font-smoothing:antialiased; padding:28px;}
+  .wrap{max-width:980px;margin:0 auto;display:grid;grid-template-columns:1fr 340px;gap:24px;align-items:start}
+  header{grid-column:1/-1;display:flex;gap:16px;align-items:center}
+  h1{margin:0;font-size:1.9rem;letter-spacing:0.6px}
+  p.lead{margin:4px 0 0;color:var(--muted)}
+  main.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:20px;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,0.5)}
+  aside.card{background:rgba(255,255,255,0.015); padding:18px;border-radius:10px}
+  .hero{display:flex;gap:18px;align-items:flex-start}
+  .illustr{width:360px;flex-shrink:0;border:6px solid rgba(0,0,0,0.25);border-radius:8px;background:linear-gradient(180deg,#184c33,#0f3b28);padding:12px}
+  .illustr img{width:100%;height:auto;display:block;border-radius:6px}
+  h2.section{margin:0 0 8px;color:var(--accent)}
+  .muted{color:var(--muted)}
+  ul.ingredients{list-style:disc;margin-left:18px}
+  .actions{display:flex;gap:10px;margin-top:12px}
+  button.btn{background:transparent;border:2px solid var(--accent);color:var(--accent);padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:600}
+  button.solid{background:var(--accent);color:#07241a;border:none}
+  .history{margin-top:6px;background:rgba(255,255,255,0.01);padding:12px;border-radius:8px;color:var(--muted)}
+  .note{font-size:0.92rem;color:var(--muted);margin-top:10px}
+  footer{grid-column:1/-1;text-align:center;margin-top:18px;color:var(--muted);font-size:0.9rem}
+  @media(max-width:880px){.wrap{grid-template-columns:1fr;padding:0 16px}.illustr{width:100%}.aside{order:2}}
+  /* print */
+  @media print{body{background:white;color:black} aside.card, .actions, footer {display:none}}
+</style>
+</head>
+<body>
+<div class="wrap" role="main">
+  <header>
+    <div>
+      <h1>Коктейл „Кума Лиса“</h1>
+      <p class="lead">Истинската рецепта — само <strong>горещ шоколад</strong> и <strong>мастика</strong>. Носталгична ретро визия.</p>
+    </div>
+  </header>
+
+  <main class="card" aria-labelledby="main-title">
+    <div class="hero">
+      <div class="illustr" aria-hidden="false">
+        <!-- Retro fox image (вдъхновена от зелена опаковка) -->
+        <img src="A_webpage_in_Bulgarian_language_showcases_the_cock.png" alt="Ретро шоколадова лисица — Кума Лиса">
+      </div>
+
+      <div style="flex:1">
+        <h2 id="main-title" class="section">Рецепта (истинска версия)</h2>
+        <p class="muted">Това е класическата, тънка и силна версия, както се сервира в Пампорово от Оги Мастиката.</p>
+
+        <h3 class="section" style="margin-top:12px">Съставки</h3>
+        <ul class="ingredients">
+          <li>Горещ шоколад — 180–220 ml (плътен, от качествено какао и/или разтопен шоколад)</li>
+          <li>Мастика — 20–30 ml (регулирай според силата на мастиката и предпочитана ароматност)</li>
+        </ul>
+
+        <div class="actions" role="region" aria-label="Действия">
+          <button class="btn" id="copyBtn">Копирай рецептата</button>
+          <button class="btn solid" id="printBtn">Печат</button>
+        </div>
+
+        <div class="history" style="margin-top:14px">
+          <h3 style="margin:0;color:var(--accent)">История</h3>
+          <p class="muted" style="margin:8px 0 0">
+            Коктейлът „Кума Лиса“ в тази версия е популярен в Пампорово и се свързва с бармана, известен като <strong>Оги Мастиката</strong>. Традицията е проста — мощен, ароматен горещ шоколад с дъх на мастика, поднесен горещ.
+          </p>
+        </div>
+
+        <p class="note">Съвет: добавяй мастиката бавно — опитвай на 10 ml стъпки, за да намериш баланса между сладостта на шоколада и анасоновата свежест на мастиката.</p>
+      </div>
+    </div>
+  </main>
+
+  <aside class="card" aria-labelledby="aside-title">
+    <h2 id="aside-title" class="section">Метод</h2>
+    <ol style="color:var(--muted); margin:6px 0 0; padding-left:18px">
+      <li>Приготви плътен горещ шоколад: загрей 180–220 ml мляко с 20–30 g тъмен шоколад (или 2 с.л. какао + захар) до гладка, кадифена текстура.</li>
+      <li>Остави леко да поизстине (не трябва да е врящ), за да не се изпарят летливите аромати на мастиката.</li>
+      <li>Добави 20–30 ml мастика, разбъркай добре и опитай. Коригирай количеството по вкус.</li>
+      <li>Сервирай в предварително затоплена чаша. По желание — малко настъргана шоколадова кора на повърхността.</li>
+    </ol>
+
+    <div style="margin-top:12px">
+      <h3 class="section">Бележки за мастиката</h3>
+      <p class="muted" style="margin:6px 0 0">Мастиката е силен анасонов ликьор — вкусово доминираща. Ако използваш домашна мастика или много силна търговска, намали дозата.</p>
+    </div>
+  </aside>
+
+  <footer>
+    © Кума Лиса — Рецепта и история. Автор: Оги Мастиката (по идея на бара в Пампорово). Можеш да свалиш или копираш рецептата.
+  </footer>
+</div>
+
+<script>
+document.getElementById('copyBtn').addEventListener('click', async ()=>{
+  const text = [
+    "Кума Лиса — Истинска рецепта",
+    "Съставки:",
+    "- 180–220 ml горещ шоколад",
+    "- 20–30 ml мастика",
+    "",
+    "Метод: Приготви плътен горещ шоколад, остави да се охлади леко, добави мастика и сервирай."
+  ].join('\\n');
+  try {
+    await navigator.clipboard.writeText(text);
+    alert('Рецептата е копирана в клипборда.');
+  } catch(e){
+    const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); alert('Рецептата е копирана (fallback).'); } catch(err){ alert('Неуспешно копиране.'); }
+    ta.remove();
+  }
+});
+document.getElementById('printBtn').addEventListener('click', ()=> window.print());
+</script>
+
+</body>
+</html>
